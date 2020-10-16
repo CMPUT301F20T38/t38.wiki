@@ -45,3 +45,5 @@
 |**Location**|*******|****************************************|********|*******|*****|***|
 |US 09.01.01|owner|specify a geo location on a map of where to receive a book when I accept a request on the book.|11|High|no|
 |US 09.02.01|borrower| view the geo location of where to receive a book I will be borrowing.|10|Med|no|
+|||Total Story Points| 220| ||
+|||Finished Story Points|0|||
