@@ -1,3 +1,9 @@
+
+# Here is the Backlog Table
+* Story Point and Risk level are calculated by taking the average of each member's input. A more detail data is in the [Google Sheet ](https://docs.google.com/spreadsheets/d/1oRnxq-SK2qE1KHyiecxMuGgityS6rMwk30dI-NJ3An0/edit#gid=0) 
+* Story Point: Fibonacci number sequences (1,3,5,8,13,21(max))
+* Risk level: 3 Levels, High-Med-Low
+
 | User Story ID  |User|Description|Story Point(avg)|Risk Level|Completed?|
 | ------------- | -|------------------|--------|-------|-----------|
 |**Books**|*******|****************************************|********|*******|*****|***|
