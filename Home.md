@@ -7,6 +7,6 @@ Meeting the Team
 * [Nizihong](https://github.com/Nizihong)
 # Project Project Part 2 -- Preparation
 
-* [Product Backlog](https://github.com/CMPUT301F20T38/t38/wiki/Planning)
+* [Product Backlog](https://github.com/CMPUT301F20T38/t38/wiki/Project-Timeline-Backlog)
 * [User Interface Mockups](https://github.com/CMPUT301F20T38/t38/blob/main/doc/Description.pdf)
 
