@@ -7,5 +7,5 @@ Meeting the Team
 * [Nizihong](https://github.com/Nizihong)
 # Project Project Part 2 -- Preparation
 
-* [Product Backlog](https://docs.google.com/spreadsheets/d/1oRnxq-SK2qE1KHyiecxMuGgityS6rMwk30dI-NJ3An0/edit?ts=5f810f9b#gid=0)
+* [Product Backlog](https://github.com/CMPUT301F20T38/t38/wiki/Planning)
 
