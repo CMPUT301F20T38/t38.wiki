@@ -10,5 +10,5 @@ Meeting the Team
 * [Product Backlog](https://github.com/CMPUT301F20T38/t38/wiki/Project-Timeline-Backlog)
 * [User Interface Mockups](https://github.com/CMPUT301F20T38/t38/blob/main/doc/Description_2.pdf)
 * [Storyboard Sequences](https://github.com/CMPUT301F20T38/t38/blob/main/doc/mockup.pdf)
-* [Object-Oriented Analysis(UML)](https://github.com/CMPUT301F20T38/t38/blob/main/doc/WechatIMG593.png)
+* [Object-Oriented Analysis(UML)](https://github.com/CMPUT301F20T38/t38/wiki/UML)
 
