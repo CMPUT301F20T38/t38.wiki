@@ -1,1 +1,1 @@
-![alt text](http://https://github.com/CMPUT301F20T38/t38/blob/main/doc/mockup.pdf/to/img.png)
+![](https://github.com/CMPUT301F20T38/t38/blob/main/doc/Description.png)
