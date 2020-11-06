@@ -13,4 +13,7 @@
 * [Object-Oriented Analysis(UML)](https://github.com/CMPUT301F20T38/t38/wiki/UML)
 
 # Project Project Part 3 -- Half-Way Checkpoint
-
+* [Product Backlog]
+* [User Interface Mockups]
+* [Storyboard Sequences]
+* [Object-Oriented Analysis(UML)]
