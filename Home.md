@@ -16,4 +16,4 @@
 * [Product Backlog](https://github.com/CMPUT301F20T38/t38/wiki/Product-Backlog-Part3)
 * [User Interface Mockups](https://github.com/CMPUT301F20T38/t38/blob/main/doc/User%20interface%20mock%20part3.pdf)
 * [Storyboard Sequences]
-* [Object-Oriented Analysis(UML)]
+* [Object-Oriented Analysis(UML)](https://github.com/CMPUT301F20T38/t38/blob/main/doc/UML%20part3.png)
