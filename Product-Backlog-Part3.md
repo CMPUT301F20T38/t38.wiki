@@ -8,7 +8,7 @@
 |**Books**|*******|****************************************|********|*******|*****|***|
 |US 01.01.01|owner| add a book to my book list, with a clear, suitable description (at least title, author, and ISBN)|4|Med|yes|
 |US 01.02.01|owner| get book description by scanning ISBN.|5|Low|no|
-|US 01.03.01|owner or borrower|  a book has a status of available, requested, accepted, or borrowed.|4|Low|yew|
+|US 01.03.01|owner or borrower|  a book has a status of available, requested, accepted, or borrowed.|4|Low|yes|
 |US 01.04.01|owner| view a list of all my books, and their descriptions, statuses, and current borrowers.|4|Med|yes|
 |US 01.05.01|owner| view a list of all my books with a filter by status.|3|Low|yes|
 |US 01.06.01|owner| view, and edit a book description.|5|Low|yes|
@@ -16,24 +16,24 @@
 |**User profile**|*******|****************************************|********|*******|*****|***|
 |US 02.01.01|owner or borrower| create a profile with a unique username and my contact information.|3|High|yes|
 |US 02.02.01|owner or borrower| edit the contact information in my profile.|4|Med|yes|
-|US 02.03.01|owner or borrower| retrieve and show the profile of a presented username.|7|med|yes|
+|US 02.03.01|owner or borrower| retrieve and show the profile of a presented username.|7|med|no|
 |**Searching**|*******|****************************************|********|*******|*****|***|
 |US 03.01.01|borrower| specify a keyword to search for all books that are not currently accepted or borrowed whose description contains the keyword.|7|High|yes|
 |US 03.02.01|borrower|search results to show each book with its description, owner username, and status.|9|High|yes|
 |**Requesting**|*******|****************************************|********|*******|*****|***|
 |US 04.01.01|borrower| request a book that is not currently accepted or borrowed|10|Med|yes|
-|US 04.02.01|borrower| view a list of books I have requested, each book with its description, owner username, and status.|9|Med|no|
+|US 04.02.01|borrower| view a list of books I have requested, each book with its description, owner username, and status.|9|Med|yes|
 |US 04.03.01|owner| notified of a request.|8|Med|yes|
-|US 04.04.01|owner| view all the requests on one of my books.|11|Med|no|
+|US 04.04.01|owner| view all the requests on one of my books.|11|Med|yes|
 |**Accepting**|*******|****************************************|********|*******|*****|***|
-|US 05.01.01|owner| accept a request on one of my books. (Any other requests on the book are declined.)|11|high|no|
+|US 05.01.01|owner| accept a request on one of my books. (Any other requests on the book are declined.)|11|high|yes|
 |US 05.02.01| owner|decline a request on one of my books.|9|high|yes|
 |US 05.03.01|borrower| notified by an accepted request.|10|high|no|
-|US 05.04.01|borrower| view a list of books I have requested that are accepted, each book with its description, and owner username.|9|Med|no|
+|US 05.04.01|borrower| view a list of books I have requested that are accepted, each book with its description, and owner username.|9|Med|yes|
 |**Borrowing**|*******|****************************************|********|*******|*****|***|
 |US 06.01.01|owner| hand over a book by scanning the book ISBN code and denoting the book as borrowed.|10|Med|no|
 |US 06.02.01|borrower|receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.|10|Med|no|
-|US 06.03.01|borrower|view a list of books I am borrowing, each book with its description and owner username.|9|High|no|
+|US 06.03.01|borrower|view a list of books I am borrowing, each book with its description and owner username.|9|High|yes|
 |**Returning**|*******|****************************************|********|*******|*****|***|
 |US 07.01.01|borrower|  hand over a book I borrowed by scanning the book ISBN code to denote the book as available.|11|High|no|
 |US 07.02.01|owner|  receive a returned book by scanning the book ISBN code to confirm I have it available.|11|High|no|
