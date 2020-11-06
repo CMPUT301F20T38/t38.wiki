@@ -1,4 +1,4 @@
-Meeting the Team
+* 1. Meeting the Team
 * [jieyuan-bi](https://github.com/jieyuan-bi)
 * [ jichengnorth](https://github.com/jichengnorth)
 * [Yeelin01](https://github.com/Yeelin01)
@@ -11,4 +11,6 @@ Meeting the Team
 * [User Interface Mockups](https://github.com/CMPUT301F20T38/t38/blob/main/doc/Description_2.pdf)
 * [Storyboard Sequences](https://github.com/CMPUT301F20T38/t38/blob/main/doc/mockup.pdf)
 * [Object-Oriented Analysis(UML)](https://github.com/CMPUT301F20T38/t38/wiki/UML)
+
+# Project Project Part 3 -- Preparation
 
