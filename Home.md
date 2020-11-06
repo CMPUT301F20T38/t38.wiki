@@ -12,5 +12,5 @@
 * [Storyboard Sequences](https://github.com/CMPUT301F20T38/t38/blob/main/doc/mockup.pdf)
 * [Object-Oriented Analysis(UML)](https://github.com/CMPUT301F20T38/t38/wiki/UML)
 
-# Project Project Part 3 -- Preparation
+# Project Project Part 3 -- Half-Way Checkpoint
 
