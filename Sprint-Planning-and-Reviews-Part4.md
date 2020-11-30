@@ -1,21 +1,23 @@
 
-* **Thursday, October 1st, 2020:**
-  * Story Point and Risk level are calculated by taking the average of each member's input.
-  * Discussed the division of work among members* 
-* **Thursday, October 8th, 2020:**
-  * Review the product backlog and the story point
-  * Create the wiki for the project
-* **Thursday, October 15th, 2020:**
-  * Review Part Two 
-  * Discuss and create UML
-  * Discuss and create the MockUp Interface
-* **Thursday, October 22th, 2020:**
-  * Make the plan for Part Three
-* **Sunday, October 25th, 2020:**
-  * Discuss and create firebase for the app
-* **Thursday, October 29th, 2020:**
-  * Create the basic frame for the app
-* **Thursday, November 5th, 2020:**
+* **Saturday, November 7st, 2020:**
+  * Start to discuss how to link map to the code
+  * Discussion plans and assign work for part 4
+* **Monday, November 9th, 2020:**
+  * Review the previous work and made a brief summary
+  * Discuss how to add ISBN
+* **Thursday, November 12th, 2020:**
+  * Discuss the bug we met
+  * Discuss how to save ISBN and map info into firebase
+* **Thursday, November 19th, 2020:**
+  * Review the previous work and made a brief summary
+  * Discuss how to make the transfer between different page better
+* **Thursday, November 26th, 2020:**
+  * Review the previous work and made a brief summary
+  * Assign UML, mockup, and other works for our team members
+* **Saturday, November 28th, 2020:**
+  * Discuss demo order
+  * Make demo video
+* **Sunday, November 29th, 2020:**
   * Test the app so far
   * Review Part Three Performance
 
