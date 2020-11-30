@@ -24,5 +24,5 @@
 * [User Interface Mockups]
 * [Storyboard Sequences](https://github.com/CMPUT301F20T38/t38/blob/main/doc/part4_storyboard.png)
 * [Sprint Planning and Reviews](https://github.com/CMPUT301F20T38/t38/wiki/Sprint-Planning-and-Reviews-Part4)
-* [Object-Oriented Analysis(UML)]
+* [Object-Oriented Analysis(UML)](https://github.com/CMPUT301F20T38/t38/wiki/UML-final)
 * [Demonstration Video]
