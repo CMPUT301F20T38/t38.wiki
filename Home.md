@@ -26,3 +26,4 @@
 * [Sprint Planning and Reviews](https://github.com/CMPUT301F20T38/t38/wiki/Sprint-Planning-and-Reviews-Part4)
 * [Object-Oriented Analysis(UML)](https://github.com/CMPUT301F20T38/t38/wiki/UML-final)
 * [Demonstration Video](https://drive.google.com/file/d/1y-Ah7t8zorLD0bhXWN8_HHbgX_XrPPe9/view?usp=sharing)
+* [JavaDoc] (https://nizihong.github.io/CMPUT301F20T38.github.io/)
