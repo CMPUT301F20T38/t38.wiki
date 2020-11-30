@@ -35,8 +35,8 @@
 |US 06.02.01|borrower|receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.|10|Med|yes|
 |US 06.03.01|borrower|view a list of books I am borrowing, each book with its description and owner username.|9|High|yes|
 |**Returning**|*******|****************************************|********|*******|*****|***|
-|US 07.01.01|borrower|  hand over a book I borrowed by scanning the book ISBN code to denote the book as available.|11|High|no|
-|US 07.02.01|owner|  receive a returned book by scanning the book ISBN code to confirm I have it available.|11|High|no|
+|US 07.01.01|borrower|  hand over a book I borrowed by scanning the book ISBN code to denote the book as available.|11|High|yes|
+|US 07.02.01|owner|  receive a returned book by scanning the book ISBN code to confirm I have it available.|11|High|yes|
 |**Photographs**|*******|****************************************|********|*******|*****|***|
 |US 08.01.01|owner| optionally attach a photograph to a book of mine.|8|Low|yes|
 |US 08.02.01|owner| delete any attached photograph for a book of mine.|7|Low|yes|
