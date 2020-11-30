@@ -20,4 +20,4 @@
 * [Object-Oriented Analysis(UML)](https://github.com/CMPUT301F20T38/t38/blob/main/doc/UML%20part3.png)
 
 # Project Project Part 4 -- Half-Way Checkpoint
-* [Product Backlog]
+* [Product Backlog](https://github.com/CMPUT301F20T38/t38/wiki/Product-Backlog-Part4)
