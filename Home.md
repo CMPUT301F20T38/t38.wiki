@@ -22,6 +22,6 @@
 # Project Project Part 4 -- Half-Way Checkpoint
 * [Product Backlog](https://github.com/CMPUT301F20T38/t38/wiki/Product-Backlog-Part4)
 * [User Interface Mockups]
-* [Storyboard Sequences](https://github.com/CMPUT301F20T38/t38/blob/main/doc/Part3_storyboard.png)
+* [Storyboard Sequences](https://github.com/CMPUT301F20T38/t38/blob/main/doc/part4_storyboard.png)
 * [Sprint Planning and Reviews]
 * [Object-Oriented Analysis(UML)]
