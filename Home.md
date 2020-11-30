@@ -19,7 +19,7 @@
 * [Sprint Planning and Reviews](https://github.com/CMPUT301F20T38/t38/wiki/Sprint-Planning-and-Reviews)
 * [Object-Oriented Analysis(UML)](https://github.com/CMPUT301F20T38/t38/blob/main/doc/UML%20part3.png)
 
-# Project Project Part 4 -- Half-Way Checkpoint
+# Project Project Part 4 -- Final Checkpoint
 * [Product Backlog](https://github.com/CMPUT301F20T38/t38/wiki/Product-Backlog-Part4)
 * [User Interface Mockups]
 * [Storyboard Sequences](https://github.com/CMPUT301F20T38/t38/blob/main/doc/part4_storyboard.png)
