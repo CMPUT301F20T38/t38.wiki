@@ -21,7 +21,7 @@
 
 # Project Project Part 4 -- Final Checkpoint
 * [Product Backlog](https://github.com/CMPUT301F20T38/t38/wiki/Product-Backlog-Part4)
-* [User Interface Mockups](https://github.com/CMPUT301F20T38/t38/blob/main/doc/interfacepart4.pdf)
+* [User Interface Mockups](https://github.com/CMPUT301F20T38/t38/blob/main/doc/part4%20interface.pdf)
 * [Storyboard Sequences](https://github.com/CMPUT301F20T38/t38/blob/main/doc/part4_storyboard.png)
 * [Sprint Planning and Reviews](https://github.com/CMPUT301F20T38/t38/wiki/Sprint-Planning-and-Reviews-Part4)
 * [Object-Oriented Analysis(UML)](https://github.com/CMPUT301F20T38/t38/wiki/UML-final)
